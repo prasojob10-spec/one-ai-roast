@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """One-Line AI Roast: 140-Character Sprint - entry.
 
-This is the entrypoint for make.fun's "One-Line AI Roast: 140-Character Sprint" bounty.
+This is the entrypoint for make.fun's "One-Line AI Roast:
+140-Character Sprint" bounty.
 
-When run, it writes one line (106 characters): a one-line roast of an AI assistant, to
-/output/entry.txt, the path the make.fun program/v1 harness reads, and
-prints the same line to stdout.
+When run, it writes one line (106 characters): a one-line roast of
+an AI assistant, to /output/entry.txt, the path the make.fun
+program/v1 harness reads, and prints the same line to stdout.
 
 The line itself must stay exactly as written in entry.txt.
 """
