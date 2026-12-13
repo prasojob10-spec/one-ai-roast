@@ -4,7 +4,7 @@
 This is the entrypoint for make.fun's "One-Line AI Roast:
 140-Character Sprint" bounty.
 
-When run, it writes one line (106 characters): a one-line roast of
+When run, it writes one line (124 characters): a one-line roast of
 an AI assistant, to /output/entry.txt, the path the make.fun
 program/v1 harness reads, and prints the same line to stdout.
 
@@ -13,7 +13,7 @@ The line itself must stay exactly as written in entry.txt.
 import os
 
 # The entry line. Keep this exactly in sync with entry.txt.
-LINE = "You're not artificial intelligence. You're autocomplete with a confidence problem and a subscription page."
+LINE = "You're not a co-pilot. You're a backseat driver who learned to drive from the owner's manual and still needs a subscription."
 
 OUTPUT_PATH = "/output/entry.txt"
 
